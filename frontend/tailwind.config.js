@@ -8,7 +8,7 @@ export default {
         paper: '#F2F1EC',
         surface: '#FFFFFF',
         line: '#DEDBD3',
-        signal: '#2F5D8A', // surveyor blue - primary actions
+        signal: '#2563EB', // primary actions (updated to indigo)
         brass: '#A9792C', // secondary accent - price tags, markers
         success: '#3F6657', // sage - "available / for rent" state
         danger: '#B23A2E', // errors, destructive actions
